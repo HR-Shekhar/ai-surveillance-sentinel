@@ -1,0 +1,362 @@
+2026-04-02 01:37:07,851 [INFO] core.alert_manager: Alert database initialized: /home/chibipaw/ML_projects/ai-surveillance/database/alerts.db
+2026-04-02 01:37:07,853 [INFO] core.camera: Connecting to camera: http://10.12.76.200:4747/video
+2026-04-02 01:37:07,854 [INFO] core.camera: Camera started with source: http://10.12.76.200:4747/video
+2026-04-02 01:37:07,854 [INFO] __main__: Initializing face recognition engine...
+2026-04-02 01:37:07,854 [INFO] __main__: Face detection loop started
+2026-04-02 01:37:07,855 [INFO] __main__: VLM analysis loop started
+2026-04-02 01:37:07,855 [INFO] __main__: All background services started
+2026-04-02 01:37:07,881 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.141.216:5000
+2026-04-02 01:37:07,884 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-04-02 01:37:08,105 [WARNING] core.camera: Failed to open camera
+2026-04-02 01:37:09,381 [INFO] matplotlib.font_manager: Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Can not load face (unknown file format; error code 0x2)
+2026-04-02 01:37:09,401 [INFO] matplotlib.font_manager: generated new fontManager
+2026-04-02 01:37:09,784 [INFO] core.face_engine: Initializing InsightFace model...
+2026-04-02 01:37:13,106 [INFO] core.camera: Connecting to camera: http://10.12.76.200:4747/video
+2026-04-02 01:37:13,436 [WARNING] core.camera: Failed to open camera
+2026-04-02 01:37:18,436 [INFO] core.camera: Connecting to camera: http://10.12.76.200:4747/video
+2026-04-02 01:37:19,134 [WARNING] core.camera: Failed to open camera
+2026-04-02 01:37:24,134 [INFO] core.camera: Connecting to camera: http://10.12.76.200:4747/video
+2026-04-02 01:37:24,648 [WARNING] core.camera: Failed to open camera
+2026-04-02 01:37:29,649 [INFO] core.camera: Connecting to camera: http://10.12.76.200:4747/video
+2026-04-02 01:37:31,927 [INFO] core.camera: Camera connected successfully
+2026-04-02 01:37:51,263 [INFO] core.face_engine: InsightFace model initialized successfully
+2026-04-02 01:37:51,263 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:37:51,263 [INFO] __main__: ✅ Face recognition engine ready
+2026-04-02 01:37:51,263 [INFO] __main__: Initializing VLM engine...
+2026-04-02 01:37:51,265 [INFO] core.vlm_engine: VLM Engine initialized with model: moondream
+2026-04-02 01:37:51,265 [INFO] __main__: ✅ VLM engine ready
+2026-04-02 01:37:56,263 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:01,264 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:05,522 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013805.mp4
+2026-04-02 01:38:05,567 [WARNING] core.alert_manager: 🚨 ALERT [UNKNOWN_FACE]: Unregistered person detected (confidence: 0.00)
+2026-04-02 01:38:06,264 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:06,303 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:38:07,714 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:08,295 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:11,265 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:16,265 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:17,573 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013805.mp4 (300 frames, ~20.0s)
+2026-04-02 01:38:21,266 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:22,891 [WARNING] core.vlm_engine: VLM analysis timed out
+2026-04-02 01:38:26,266 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:28,952 [INFO] core.recorder: 📹 Recording event: FIRE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_013828.mp4
+2026-04-02 01:38:28,957 [WARNING] core.alert_manager: 🚨 ALERT [FIRE]: {"alert": true, "type": "SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON", "confidence": 0.0, "description": "Fire alarm going off in the background of a computer screen displaying a video feed from a surveillan
+2026-04-02 01:38:29,636 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:38:30,053 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:30,606 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:31,155 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:31,267 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:31,700 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:32,293 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:32,300 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:32,304 [WARNING] core.alert_manager: 🚨 ALERT [NONE]: Fire alarm going off in the background.
+2026-04-02 01:38:32,847 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:33,403 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:33,962 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:34,518 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:35,074 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:35,671 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:35,676 [WARNING] core.alert_manager: 🚨 ALERT [UNKNOWN_FACE]: Unregistered person detected (confidence: 0.00)
+2026-04-02 01:38:35,731 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:36,246 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:36,267 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:36,811 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:38,995 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:39,154 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:39,560 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:40,118 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:40,686 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:40,767 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_013828.mp4 (300 frames, ~20.0s)
+2026-04-02 01:38:41,232 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013841.mp4
+2026-04-02 01:38:41,267 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:41,815 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:41,899 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:38:42,396 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:42,541 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:42,546 [WARNING] core.alert_manager: 🚨 ALERT [SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON]: 
+2026-04-02 01:38:42,954 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:43,509 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:44,065 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:44,615 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:45,171 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:45,806 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:46,048 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:46,268 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:46,355 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:46,915 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:47,470 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:48,032 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:48,583 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:49,191 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:49,560 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:49,744 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:50,318 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:50,877 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:51,268 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:51,449 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:52,000 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:52,560 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:52,872 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013841.mp4 (300 frames, ~20.0s)
+2026-04-02 01:38:53,018 [INFO] core.recorder: 📹 Recording event: FIRE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_013853.mp4
+2026-04-02 01:38:53,121 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:53,611 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:38:53,673 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:54,225 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:56,269 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:38:56,437 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:59,875 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:38:59,881 [WARNING] core.alert_manager: 🚨 ALERT [FIRE]: {"alert": true, "type": "SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON", "confidence": 0.0, "description": "Fire or smoke in the background of a computer screen."
+2026-04-02 01:39:01,270 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:03,276 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:05,013 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_013853.mp4 (300 frames, ~20.0s)
+2026-04-02 01:39:06,270 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:06,673 [INFO] core.recorder: 📹 Recording event: SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON -> /home/chibipaw/ML_projects/ai-surveillance/recordings/SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON_20260402_013906.mp4
+2026-04-02 01:39:07,129 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET / HTTP/1.1" 200 -
+2026-04-02 01:39:07,158 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-04-02 01:39:07,159 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-04-02 01:39:07,278 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /video_feed HTTP/1.1" 200 -
+2026-04-02 01:39:07,370 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /api/faces HTTP/1.1" 200 -
+2026-04-02 01:39:07,371 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /api/recordings HTTP/1.1" 200 -
+2026-04-02 01:39:07,372 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:07,373 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /api/alerts HTTP/1.1" 200 -
+2026-04-02 01:39:07,376 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:07,499 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:39:07,654 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 01:39:10,403 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:11,270 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:12,209 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:12] "POST /api/alerts/6/acknowledge HTTP/1.1" 200 -
+2026-04-02 01:39:12,212 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:12] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:12,387 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:14,076 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:14,082 [WARNING] core.alert_manager: 🚨 ALERT [SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON]: Fire in the building.
+2026-04-02 01:39:14,083 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:14] "GET /api/events HTTP/1.1" 200 -
+2026-04-02 01:39:14,089 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:14] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:16,271 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:17,399 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:17,834 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:17,839 [WARNING] core.alert_manager: 🚨 ALERT [SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON|FALLEN_PERSON]: Fire in the building.
+2026-04-02 01:39:17,846 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:17] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:18,640 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON_20260402_013906.mp4 (300 frames, ~20.0s)
+2026-04-02 01:39:21,271 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:21,516 [INFO] core.recorder: 📹 Recording event: SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON -> /home/chibipaw/ML_projects/ai-surveillance/recordings/SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON_20260402_013921.mp4
+2026-04-02 01:39:22,253 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:39:22,437 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:25,182 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:26,272 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:27,437 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:28,847 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:31,272 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:31,566 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:31,610 [WARNING] core.alert_manager: 🚨 ALERT [UNKNOWN_FACE]: Unregistered person detected (confidence: 0.00)
+2026-04-02 01:39:31,620 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:31] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:32,228 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:32,438 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:32,626 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:32,629 [WARNING] core.alert_manager: 🚨 ALERT [FIRE]: {"alert": true, "type": "SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON", "confidence": 0.0, "description": "Fire alarm going off in the background of a video feed from a camera."
+2026-04-02 01:39:32,633 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:32] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:32,796 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:33,291 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON_20260402_013921.mp4 (300 frames, ~20.0s)
+2026-04-02 01:39:33,374 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013933.mp4
+2026-04-02 01:39:33,958 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:34,022 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:39:34,545 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:35,135 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:35,739 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:36,273 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:36,381 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:36,531 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:36,963 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:37,474 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:37,540 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:38,129 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:38,708 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:39,285 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:39,896 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:40,235 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:40,459 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:41,043 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:41,273 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:41,632 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:42,218 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:42,475 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:42,799 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:43,379 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:43,936 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:43,961 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:44,536 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:44,991 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013933.mp4 (300 frames, ~20.0s)
+2026-04-02 01:39:45,113 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013945.mp4
+2026-04-02 01:39:45,737 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:45,763 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:39:46,276 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:46,303 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:46,871 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:47,475 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:47,479 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:47,798 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:48,064 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:48,646 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:49,226 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:49,797 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:50,377 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:50,956 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:51,276 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:51,549 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:51,663 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:52,113 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:52,479 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:52,699 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:53,285 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:53,862 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:54,445 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:55,036 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:55,392 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:55,604 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:56,166 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:56,277 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:39:56,926 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013945.mp4 (300 frames, ~20.0s)
+2026-04-02 01:39:57,269 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013957.mp4
+2026-04-02 01:39:57,479 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:39:57,844 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:57,914 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:39:58,412 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:58,935 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:58,945 [WARNING] core.alert_manager: 🚨 ALERT [NONE]: Fire alarm going off in the background.
+2026-04-02 01:39:58,967 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:39:58] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:39:59,059 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:39:59,622 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:00,211 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:00,786 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:01,277 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:01,361 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:01,939 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:01,945 [WARNING] core.alert_manager: 🚨 ALERT [UNKNOWN_FACE]: Unregistered person detected (confidence: 0.00)
+2026-04-02 01:40:01,950 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:01] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:40:02,496 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:02,497 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:02,533 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:03,098 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:03,676 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:04,240 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:04,797 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:05,368 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:05,980 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:06,225 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:06,270 [WARNING] core.alert_manager: 🚨 ALERT [FIRE]: {"alert": true, "type": "SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON", "confidence": 0.01, "description": "Fire alarm going off in the background of a video feed."
+2026-04-02 01:40:06,277 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:06,277 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:06] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:40:06,545 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:07,127 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:07,488 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:07,698 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:08,278 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:08,853 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:08,861 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_013957.mp4 (300 frames, ~20.0s)
+2026-04-02 01:40:09,415 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_014009.mp4
+2026-04-02 01:40:10,017 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:10,051 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:10,108 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:40:10,606 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:11,181 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:11,277 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:11,766 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:12,352 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:12,489 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:12,913 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:13,538 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:13,738 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:14,120 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:14,693 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:15,265 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:15,851 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:16,278 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:16,441 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:17,030 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:17,507 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:17,602 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:17,639 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:18,220 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:18,804 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:19,368 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:19,956 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:20,523 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:20,952 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_014009.mp4 (300 frames, ~20.0s)
+2026-04-02 01:40:21,158 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_014021.mp4
+2026-04-02 01:40:21,278 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:21,487 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:21,725 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:21,786 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:40:22,275 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:22,506 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:22,846 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:23,421 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:23,984 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:24,644 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:25,230 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:25,238 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:25,808 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:26,279 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:26,365 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:26,959 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:27,510 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:27,537 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:28,959 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:31,279 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:32,509 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:32,671 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_014021.mp4 (300 frames, ~20.0s)
+2026-04-02 01:40:32,822 [INFO] core.recorder: 📹 Recording event: FIRE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_014032.mp4
+2026-04-02 01:40:33,300 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:33,346 [WARNING] core.alert_manager: 🚨 ALERT [UNKNOWN_FACE]: Unregistered person detected (confidence: 0.00)
+2026-04-02 01:40:33,360 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:33] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:40:33,433 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:40:33,903 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:34,487 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:36,279 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:36,515 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:36,563 [WARNING] core.alert_manager: 🚨 ALERT [SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON]: Fire in the building.
+2026-04-02 01:40:36,572 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:36] "GET /api/stats HTTP/1.1" 200 -
+2026-04-02 01:40:37,546 [INFO] werkzeug: 127.0.0.1 - - [02/Apr/2026 01:40:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-02 01:40:40,064 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:40,070 [WARNING] core.alert_manager: 🚨 ALERT [FIRE]: {"alert": true, "type": "SMOKE|FIRE|INTRUSION|VIOLENCE|WEAPON", "confidence": 0.0, "description": "Fire alarm going off in the background of a video surveillance camera."
+2026-04-02 01:40:40,078 [ERROR] werkzeug: Error on request:
+Traceback (most recent call last):
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/serving.py", line 335, in execute
+    write(data)
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/serving.py", line 308, in write
+    self.wfile.write(b"\r\n")
+  File "/opt/miniforge3/lib/python3.12/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/serving.py", line 371, in run_wsgi
+    execute(self.server.app)
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/serving.py", line 368, in execute
+    application_iter.close()
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/wsgi.py", line 274, in close
+    callback()
+  File "/home/chibipaw/ML_projects/ai-surveillance/.venv/lib/python3.12/site-packages/werkzeug/wrappers/response.py", line 403, in close
+    self.response.close()
+RuntimeError: generator ignored GeneratorExit
+2026-04-02 01:40:40,229 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:40,778 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:41,280 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:41,859 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:42,416 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:42,966 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:43,492 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:43,543 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:44,104 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:44,661 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:44,858 [INFO] core.recorder: ✅ Recording saved: /home/chibipaw/ML_projects/ai-surveillance/recordings/FIRE_20260402_014032.mp4 (300 frames, ~20.0s)
+2026-04-02 01:40:45,216 [INFO] core.recorder: 📹 Recording event: UNKNOWN_FACE -> /home/chibipaw/ML_projects/ai-surveillance/recordings/UNKNOWN_FACE_20260402_014045.mp4
+2026-04-02 01:40:45,764 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:46,057 [INFO] core.recorder: Wrote 150 pre-event frames
+2026-04-02 01:40:46,281 [INFO] core.face_engine: Loaded 0 face(s) for 0 person(s)
+2026-04-02 01:40:46,313 [INFO] core.recorder: Already recording an event, skipping
+2026-04-02 01:40:46,930 [INFO] core.recorder: Already recording an event, skipping

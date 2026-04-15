@@ -7,7 +7,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # ── Camera Settings ──────────────────────────────────────────────
 # DroidCam WiFi URL - update the IP to match your phone
-CAMERA_URL = os.environ.get("CAMERA_URL", "http://10.12.76.200:4747/video")
+CAMERA_URL = os.environ.get("CAMERA_URL", "http://your_droidcam_ip:4747/video")
 CAMERA_FALLBACK = 0  # Fallback to system webcam if DroidCam fails
 FRAME_WIDTH = 1280
 FRAME_HEIGHT = 720
